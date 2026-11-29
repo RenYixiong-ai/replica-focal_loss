@@ -1,0 +1,195 @@
+{
+  "description": "Compact reference data extracted from the frozen research workspace for the clean repo.",
+  "extraction_date": "2026-11-30",
+  "files": [
+    {
+      "source": "jphysa_submission/figure_build/figure_input_theory.json",
+      "destination": "theory_main.csv",
+      "sha256_source": "fb0c972dda2925e32ace7289256eecdb3c4f8a566913ff0b8dd5c2e3c360da53",
+      "sha256_destination": "8394bea8bceb5203e89c403360aab0113d5699ea9e222eab0f458427ab97923f",
+      "bytes": 22601,
+      "rows": 63,
+      "note": "RS solutions for configurations A,B,C on gamma=0..5 step .25"
+    },
+    {
+      "source": "supplementary_experiments/runs/20261016_000818_ARTICLE_6797c81465/raw/theory.json",
+      "destination": "theory_controls.csv",
+      "sha256_source": "1ed1e2c4213ce030d06e59a3953d6129e58075a0012e57fe1da03c7b25ead9eb",
+      "sha256_destination": "4ac9fc3be5a6d2349c8cc25fc780d55a9b5c944a412e664cff576ff91bfcc039",
+      "bytes": 21737,
+      "rows": 63,
+      "note": "RS solutions for the balanced/intercept/size control groups"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig4_theory_curves.csv",
+      "destination": "theory_curves.csv",
+      "sha256_source": "461b6afc668dcd38d6dc70a08cb6edafd1c2b0e576a53fde583ea4303e6e3408",
+      "sha256_destination": "461b6afc668dcd38d6dc70a08cb6edafd1c2b0e576a53fde583ea4303e6e3408",
+      "bytes": 10215,
+      "rows": 63,
+      "note": "RS curves with AUC (Fig. 2)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig2_alignment_force.csv",
+      "destination": "theory_moments.csv",
+      "sha256_source": "3fdab3634b95b0ec71660953ebffa5f41a6ae56b46852c5a58088f260977d510",
+      "sha256_destination": "3fdab3634b95b0ec71660953ebffa5f41a6ae56b46852c5a58088f260977d510",
+      "bytes": 11361,
+      "rows": 63,
+      "note": "Normalised force moments M, sqrt(S) (Fig. 2 inset / App. moment figure)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig3_contraction.csv",
+      "destination": "contraction.csv",
+      "sha256_source": "b0e500af25924d7ec4a7563ccdbc30d16db31cfd43851a36b34fa844904b8b85",
+      "sha256_destination": "b0e500af25924d7ec4a7563ccdbc30d16db31cfd43851a36b34fa844904b8b85",
+      "bytes": 7731,
+      "rows": 63,
+      "note": "Scale and intercept ratios a/a0, |b|/|b0| (Fig. 2d)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig3_decomposition_A.csv",
+      "destination": "decomposition_A.csv",
+      "sha256_source": "7c5df4a37a6a07e7be1f51616f92d4dfdf32ea7adc73ac8957606c748c1ed173",
+      "sha256_destination": "7c5df4a37a6a07e7be1f51616f92d4dfdf32ea7adc73ac8957606c748c1ed173",
+      "bytes": 4204,
+      "rows": 21,
+      "note": "Endpoint decomposition for configuration A (App.)"
+    },
+    {
+      "source": "supplementary_experiments/runs/20261015_200610_G34_fafed3c7ef/tables/finite.csv",
+      "destination": "finite_main_per_seed.csv",
+      "sha256_source": "3a7f4c164b347180114fe9334a216c68954705e01eec9a054e446b75a9fd48bb",
+      "sha256_destination": "3a7f4c164b347180114fe9334a216c68954705e01eec9a054e446b75a9fd48bb",
+      "bytes": 87551,
+      "rows": 180,
+      "note": "Per-seed d=800 ERM results, 10 datasets x 6 gammas x A,B,C"
+    },
+    {
+      "source": "supplementary_experiments/runs/20261015_200610_G34_fafed3c7ef/tables/finite_summary.csv",
+      "destination": "finite_main_summary.csv",
+      "sha256_source": "0be8f260fc36cc6383bf4fb9af4d3ee944fed5345ee08cf3a9df992e470526bc",
+      "sha256_destination": "0be8f260fc36cc6383bf4fb9af4d3ee944fed5345ee08cf3a9df992e470526bc",
+      "bytes": 12117,
+      "rows": 126,
+      "note": "Pointwise 95% percentile-bootstrap summary of finite_main_per_seed.csv"
+    },
+    {
+      "source": "supplementary_experiments/innovation_experiments_20261016/runs/20261016_171329_N2_ee5bd9db99/tables/n2_primary_summary.csv",
+      "destination": "matched_fpr/paired_summary.csv",
+      "sha256_source": "ec05b7b9b0b52fbe741a6c54b1083b0dd436e2e0eb7e324ecf91c4838661cbba",
+      "sha256_destination": "ec05b7b9b0b52fbe741a6c54b1083b0dd436e2e0eb7e324ecf91c4838661cbba",
+      "bytes": 1806,
+      "rows": 12,
+      "note": "Paired matched-FPR recall differences (K=3 adjusted intervals)"
+    },
+    {
+      "source": "supplementary_experiments/innovation_experiments_20261016/runs/20261016_171329_N2_ee5bd9db99/tables/test_confusion_counts.csv",
+      "destination": "matched_fpr/confusion_counts.csv",
+      "sha256_source": "a21b79365ea7963eafc17eb1b8cad495a4dd465d0e7a70bf4f4ce0c19990082e",
+      "sha256_destination": "a21b79365ea7963eafc17eb1b8cad495a4dd465d0e7a70bf4f4ce0c19990082e",
+      "bytes": 126487,
+      "rows": 720,
+      "note": "Per-seed test confusion counts and working points"
+    },
+    {
+      "source": "supplementary_experiments/innovation_experiments_20261016/runs/20261016_171329_N2_ee5bd9db99/tables/roc_per_seed.csv",
+      "destination": "matched_fpr/roc_per_seed.csv",
+      "sha256_source": "27b583391cf1f63f64da66c6895a38400e5294d190bfb85ccd93f02ed4df7c16",
+      "sha256_destination": "27b583391cf1f63f64da66c6895a38400e5294d190bfb85ccd93f02ed4df7c16",
+      "bytes": 2254152,
+      "rows": 19920,
+      "note": "Per-seed test ROC curves, d=1600"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig5_operating_points.csv",
+      "destination": "matched_fpr/operating_points.csv",
+      "sha256_source": "740ecdd39cf1c3688060159a327bc3c0c13f4f7148f4af1c185bb5fa85b0ac93",
+      "sha256_destination": "740ecdd39cf1c3688060159a327bc3c0c13f4f7148f4af1c185bb5fa85b0ac93",
+      "bytes": 1917,
+      "rows": 12,
+      "note": "Mean default / matched operating points (derived)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig3_default_matched_diff.csv",
+      "destination": "matched_fpr/default_matched_diff.csv",
+      "sha256_source": "c6cc8590bcddb3d828045ddbb6e79f06998ad0cf2b3103b4d722bbaed32ca648",
+      "sha256_destination": "c6cc8590bcddb3d828045ddbb6e79f06998ad0cf2b3103b4d722bbaed32ca648",
+      "bytes": 448,
+      "rows": 3,
+      "note": "Default vs matched recall differences (derived)"
+    },
+    {
+      "source": "supplementary_experiments/runs/20261015_225610_PHASE_e1882661ee/tables/phase_points.csv",
+      "destination": "appendix/stability_phase.csv",
+      "sha256_source": "b0ab6b8b2c817dd4ee402e5dba3e06fbc10e48d67ee517934f8e97cb87cd7136",
+      "sha256_destination": "b0ab6b8b2c817dd4ee402e5dba3e06fbc10e48d67ee517934f8e97cb87cd7136",
+      "bytes": 380346,
+      "rows": 987,
+      "note": "RS stability atlas: alpha and lambda slices (Fig. App. stability phase)"
+    },
+    {
+      "source": "supplementary_experiments/runs/20261016_000818_ARTICLE_6797c81465/tables/core_statistics.csv",
+      "destination": "appendix/finite_size_core_statistics.csv",
+      "sha256_source": "9557015716c3c1666cdabac5a37f3b8a199ed99389608f401039fd0c5ae0033f",
+      "sha256_destination": "9557015716c3c1666cdabac5a37f3b8a199ed99389608f401039fd0c5ae0033f",
+      "bytes": 116176,
+      "rows": 840,
+      "note": "Intercept and size-control summaries (Fig. App. finite size)"
+    },
+    {
+      "source": "supplementary_experiments/runs/20261016_000818_ARTICLE_6797c81465/tables/geometry_summary.csv",
+      "destination": "appendix/finite_size_geometry_summary.csv",
+      "sha256_source": "2f275e35ad37bf6b14e89ee60aea72b35aaf5ac8bd127f76cc2623cfbe3a6cc3",
+      "sha256_destination": "2f275e35ad37bf6b14e89ee60aea72b35aaf5ac8bd127f76cc2623cfbe3a6cc3",
+      "bytes": 5817,
+      "rows": 60,
+      "note": "Balanced-geometry summaries (Fig. App. finite size)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/appendix_build/derived/matched_norm_statistics.csv",
+      "destination": "appendix/matched_norm_statistics.csv",
+      "sha256_source": "a8e5a86c53b04f7123e0ef46f143f95a9bd9a6c95066d1b84b9fec4797fe3a92",
+      "sha256_destination": "a8e5a86c53b04f7123e0ef46f143f95a9bd9a6c95066d1b84b9fec4797fe3a92",
+      "bytes": 6930,
+      "rows": 60,
+      "note": "Equal-norm control statistics (Fig. App. matched controls)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/appendix_build/derived/tuning_reanalysis.csv",
+      "destination": "appendix/tuning_reanalysis.csv",
+      "sha256_source": "4c8e2e0c71f1400aa65dda18803aa937eadbcefedb9ea590ff87a4363b485aaa",
+      "sha256_destination": "4c8e2e0c71f1400aa65dda18803aa937eadbcefedb9ea590ff87a4363b485aaa",
+      "bytes": 5571,
+      "rows": 30,
+      "note": "Validation-selected penalty contrasts (Fig. App. matched controls)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/figS1_scalar_reference.csv",
+      "destination": "appendix/scalar_reference.csv",
+      "sha256_source": "3861d0b54b543e75c1fac0a96c6a544676cbf6e9dceeb83db01091f94e35cc74",
+      "sha256_destination": "3861d0b54b543e75c1fac0a96c6a544676cbf6e9dceeb83db01091f94e35cc74",
+      "bytes": 2446,
+      "rows": 24,
+      "note": "Scalar intercept-only reference comparison (Fig. App. scalar)"
+    },
+    {
+      "source": "jphysa_submission/manuscript_v4/results_build/derived/fig5_fixed_alignment_A.csv",
+      "destination": "appendix/fixed_alignment_A.csv",
+      "sha256_source": "57f09771e2b5843b34e40dfe033b33b7f8e3d3686b949aba328486a8d87bf52d",
+      "sha256_destination": "57f09771e2b5843b34e40dfe033b33b7f8e3d3686b949aba328486a8d87bf52d",
+      "bytes": 2194,
+      "rows": 21,
+      "note": "Fixed-alignment diagnostic for A (Fig. 2c dashed curve)"
+    },
+    {
+      "source": "jphysa_submission/figure_build/shiyi/teacher_student_scatter_points.npz",
+      "destination": "schematic/scatter_points.npz",
+      "sha256_source": "430253763a9072b02ffca2571a9b2ac03d8c5dcd18631eda9e32d29fb80bc63a",
+      "sha256_destination": "430253763a9072b02ffca2571a9b2ac03d8c5dcd18631eda9e32d29fb80bc63a",
+      "bytes": 4338,
+      "rows": null,
+      "note": "Scatter points for the three-panel schematic (Fig. 1)"
+    }
+  ]
+}

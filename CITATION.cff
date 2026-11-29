@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the reference data, please cite the manuscript and this repository."
+title: "Replica analysis of the binary focal loss"
+abstract: >-
+  Reference implementation and numerical data for the replica-symmetric theory
+  and finite-dimensional experiments of the binary focal loss in a
+  high-dimensional imbalanced teacher-student model.  The code separates the
+  geometric response of the trained classifier into the teacher alignment and
+  the normalised intercept, and reproduces all figures of the manuscript.
+authors:
+  - family-names: Ren
+    given-names: Yixiong
+    orcid: "https://orcid.org/0009-0000-9544-2888"
+  - family-names: Zhou
+    given-names: Jianhui
+    orcid: "https://orcid.org/0000-0003-4555-2573"
+repository-code: "https://github.com/RenYixiong-ai/replica-focal_loss"
+license: MIT
+version: 1.0.0
+date-released: "2026-11-30"
+keywords:
+  - focal loss
+  - class imbalance
+  - replica method
+  - teacher-student model
+  - high-dimensional statistics

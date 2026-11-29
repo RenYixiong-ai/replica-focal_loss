@@ -1,0 +1,50 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+          python -m pip install -r requirements-dev.txt
+      - name: Validate reference data
+        run: python scripts/validate.py
+        env:
+          PYTHONPATH: src
+          MPLCONFIGDIR: /tmp/focal-replica-mpl
+      - name: Run tests
+        run: pytest -q
+        env:
+          PYTHONPATH: src
+          MPLCONFIGDIR: /tmp/focal-replica-mpl
+      - name: Build figures
+        run: python scripts/make_figures.py
+        env:
+          PYTHONPATH: src
+          MPLCONFIGDIR: /tmp/focal-replica-mpl
+      - name: Check figure outputs
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          stems = ["fig_schematic", "fig_macro_response", "fig_performance_validation",
+                   "fig_app_stability", "fig_app_stability_phase", "fig_app_scalar",
+                   "fig_app_moments", "fig_app_matched_controls", "fig_app_finite_size"]
+          for stem in stems:
+              for ext in (".pdf", ".png"):
+                  p = Path("figures") / (stem + ext)
+                  assert p.exists() and p.stat().st_size > 2000, p
+          print("all figure outputs present")
+          PY
